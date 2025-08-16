@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkar Nay Naing - UI/UX Designer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="portfolio-container">
+        <!-- Enhanced global moving elements -->
+        <div class="global-animations">
+            <!-- Traveling particles -->
+            <div class="particle particle-1"></div>
+            <div class="particle particle-2"></div>
+            <div class="particle particle-3"></div>
+            <div class="particle particle-4"></div>
+            <div class="particle particle-5"></div>
+            
+            <!-- Wave patterns -->
+            <div class="wave-pattern wave-1"></div>
+            <div class="wave-pattern wave-2"></div>
+            
+            <!-- Neon gradient waves -->
+            <div class="neon-wave neon-wave-1"></div>
+            <div class="neon-wave neon-wave-2"></div>
+            
+            <!-- Floating geometric shapes -->
+            <div class="geometric-shape geo-1"></div>
+            <div class="geometric-shape geo-2"></div>
+            <div class="geometric-shape geo-3"></div>
+            <div class="geometric-shape geo-4"></div>
+            <div class="geometric-shape geo-5"></div>
+            
+            <!-- Orbiting elements -->
+            <div class="orbit-container orbit-1">
+                <div class="orbit-dot"></div>
+            </div>
+            <div class="orbit-container orbit-2">
+                <div class="orbit-dot"></div>
+            </div>
+            <div class="orbit-container orbit-3">
+                <div class="orbit-dot"></div>
+            </div>
+            
+            <!-- Pulsing background spots -->
+            <div class="pulse-spot pulse-1"></div>
+            <div class="pulse-spot pulse-2"></div>
+            <div class="pulse-spot pulse-3"></div>
+            
+            <!-- Gradient flowing lines */
+            <div class="flow-line flow-1"></div>
+            <div class="flow-line flow-2"></div>
+            
+            <!-- Floating dots constellation */
+            <div class="constellation">
+                <div class="constellation-dot" style="left: 20%; top: 10%;"></div>
+                <div class="constellation-dot" style="left: 25%; top: 17%;"></div>
+                <div class="constellation-dot" style="left: 30%; top: 24%;"></div>
+                <div class="constellation-dot" style="left: 35%; top: 31%;"></div>
+                <div class="constellation-dot" style="left: 40%; top: 38%;"></div>
+                <div class="constellation-dot" style="left: 45%; top: 45%;"></div>
+                <div class="constellation-dot" style="left: 50%; top: 52%;"></div>
+                <div class="constellation-dot" style="left: 55%; top: 59%;"></div>
+                <div class="constellation-dot" style="left: 60%; top: 66%;"></div>
+                <div class="constellation-dot" style="left: 65%; top: 73%;"></div>
+                <div class="constellation-dot" style="left: 70%; top: 80%;"></div>
+                <div class="constellation-dot" style="left: 75%; top: 15%;"></div>
+                <div class="constellation-dot" style="left: 80%; top: 35%;"></div>
+                <div class="constellation-dot" style="left: 85%; top: 55%;"></div>
+                <div class="constellation-dot" style="left: 90%; top: 75%;"></div>
+            </div>
+            
+            <!-- Rotating gradient rings -->
+            <div class="gradient-ring ring-1"></div>
+            <div class="gradient-ring ring-2"></div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="navigation">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <span class="logo-text">Arkar Nay Naing</span>
+                </div>
+                <div class="nav-menu" id="navMenu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#work" class="nav-link">Work</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+                <div class="nav-toggle" id="navToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-background">
+                <!-- Matrix rain effects -->
+                <div class="matrix-rain">
+                    <div class="matrix-column" style="left: 10%; animation-delay: 0s;"></div>
+                    <div class="matrix-column" style="left: 22%; animation-delay: 0.5s;"></div>
+                    <div class="matrix-column" style="left: 34%; animation-delay: 1s;"></div>
+                    <div class="matrix-column" style="left: 46%; animation-delay: 1.5s;"></div>
+                    <div class="matrix-column" style="left: 58%; animation-delay: 2s;"></div>
+                    <div class="matrix-column" style="left: 70%; animation-delay: 2.5s;"></div>
+                    <div class="matrix-column" style="left: 82%; animation-delay: 3s;"></div>
+                    <div class="matrix-column" style="left: 94%; animation-delay: 3.5s;"></div>
+                </div>
+                
+                <!-- Cyberpunk geometric shapes -->
+                <div class="cyber-shape cyber-diamond"></div>
+                <div class="cyber-shape cyber-circle"></div>
+                
+                <!-- Neon grid overlay -->
+                <div class="neon-grid"></div>
+                
+                <!-- Holographic scanning lines */
+                <div class="holo-scan-h"></div>
+                <div class="holo-scan-v"></div>
+                
+                <!-- Energy orbs -->
+                <div class="energy-orb orb-1"></div>
+                <div class="energy-orb orb-2"></div>
+                <div class="energy-orb orb-3"></div>
+                <div class="energy-orb orb-4"></div>
+            </div>
+            
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Hi, I'm <span class="name-highlight">Arkar Nay Naing</span><br>
+                    <span class="role-line">And I'm a <span id="animatedRole" class="animated-role"></span></span>
+                </h1>
+                <p class="hero-description">
+                    I craft digital experiences that are both beautiful and functional. 
+                    Passionate about creating user-centered designs that solve real problems 
+                    and delight users.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('work')">View My Work</button>
+                    <button class="btn btn-secondary">Download Resume</button>
+                </div>
+                
+                <!-- Floating elements -->
+                <div class="hero-floats">
+                    <div class="float-dot float-1"></div>
+                    <div class="float-dot float-2"></div>
+                    <div class="float-dot float-3"></div>
+                    <div class="float-dot float-4"></div>
+                    <div class="float-triangle"></div>
+                    <div class="float-small-dots">
+                        <div class="small-dot" style="left: 15%; top: 20%;"></div>
+                        <div class="small-dot" style="left: 27%; top: 80%;"></div>
+                        <div class="small-dot" style="left: 39%; top: 60%;"></div>
+                        <div class="small-dot" style="left: 51%; top: 20%;"></div>
+                        <div class="small-dot" style="left: 63%; top: 40%;"></div>
+                        <div class="small-dot" style="left: 75%; top: 70%;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="section-background">
+                <!-- Enhanced floating particles -->
+                <div class="about-particles">
+                    <div class="about-particle" style="left: 5%; top: 10%;"></div>
+                    <div class="about-particle" style="left: 15%; top: 20%;"></div>
+                    <div class="about-particle" style="left: 25%; top: 30%;"></div>
+                    <div class="about-particle" style="left: 35%; top: 40%;"></div>
+                    <div class="about-particle" style="left: 45%; top: 50%;"></div>
+                    <div class="about-particle" style="left: 55%; top: 60%;"></div>
+                    <div class="about-particle" style="left: 65%; top: 70%;"></div>
+                    <div class="about-particle" style="left: 75%; top: 80%;"></div>
+                    <div class="about-particle" style="left: 85%; top: 15%;"></div>
+                    <div class="about-particle" style="left: 95%; top: 35%;"></div>
+                    <div class="about-particle" style="left: 10%; top: 55%;"></div>
+                    <div class="about-particle" style="left: 20%; top: 75%;"></div>
+                    <div class="about-particle" style="left: 30%; top: 85%;"></div>
+                    <div class="about-particle" style="left: 40%; top: 25%;"></div>
+                    <div class="about-particle" style="left: 50%; top: 45%;"></div>
+                    <div class="about-particle" style="left: 60%; top: 65%;"></div>
+                    <div class="about-particle" style="left: 70%; top: 35%;"></div>
+                    <div class="about-particle" style="left: 80%; top: 55%;"></div>
+                </div>
+                
+                <!-- Gradient waves -->
+                <div class="about-wave about-wave-1"></div>
+                <div class="about-wave about-wave-2"></div>
+                
+                <!-- Geometric shapes -->
+                <div class="about-geo about-square"></div>
+                <div class="about-geo about-circle"></div>
+                <div class="about-geo about-triangle"></div>
+                <div class="about-geo about-ring"></div>
+                
+                <!-- Light orbs -->
+                <div class="about-orb about-orb-1"></div>
+                <div class="about-orb about-orb-2"></div>
+                <div class="about-orb about-orb-3"></div>
+                <div class="about-orb about-orb-4"></div>
+                <div class="about-orb about-orb-5"></div>
+                
+                <!-- Constellation stars */
+                <div class="about-stars">
+                    <div class="about-star" style="left: 30%; top: 15%;"></div>
+                    <div class="about-star" style="left: 38%; top: 40%;"></div>
+                    <div class="about-star" style="left: 46%; top: 65%;"></div>
+                    <div class="about-star" style="left: 54%; top: 90%;"></div>
+                    <div class="about-star" style="left: 62%; top: 25%;"></div>
+                    <div class="about-star" style="left: 70%; top: 50%;"></div>
+                    <div class="about-star" style="left: 78%; top: 75%;"></div>
+                    <div class="about-star" style="left: 86%; top: 10%;"></div>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title neon-text">About Me</h2>
+                    <p class="section-subtitle">
+                        I believe great design starts with understanding people and their needs
+                    </p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="about-title">My Background & Journey</h3>
+                        <p class="about-paragraph">
+                            A highly motivated and enthusiastic UI/UX Designer, graduated from the 
+                            <span class="highlight">University of Computer Studies, Mandalay</span>, 
+                            with a specialization in Business Information Systems.
+                        </p>
+                        <p class="about-paragraph">
+                            I am building my expertise in designing intuitive and engaging user experiences, 
+                            as well as in frontend development and business analysis. My academic background 
+                            provides a solid foundation for understanding how technology can solve business challenges.
+                        </p>
+                        <p class="about-paragraph">
+                            I am eager to apply my skills to create user-centered designs through hands-on 
+                            projects and practical experience, continuously learning and growing in this 
+                            dynamic field.
+                        </p>
+                        
+                        <!-- Skills with 3D icons -->
+                        <div class="skills-grid">
+                            <div class="skill-card skill-card-1">
+                                <div class="skill-icon skill-icon-ux">
+                                    <div class="icon-element icon-rect-1"></div>
+                                    <div class="icon-element icon-rect-2"></div>
+                                    <div class="icon-element icon-line-1"></div>
+                                    <div class="icon-element icon-line-2"></div>
+                                </div>
+                                <div class="skill-title">UI/UX Design</div>
+                                <div class="skill-subtitle">User Experience Focus</div>
+                            </div>
+                            
+                            <div class="skill-card skill-card-2">
+                                <div class="skill-icon skill-icon-dev">
+                                    <div class="icon-element code-line-1"></div>
+                                    <div class="icon-element code-line-2"></div>
+                                    <div class="icon-element code-line-3"></div>
+                                    <div class="icon-element code-line-4"></div>
+                                    <div class="icon-element code-dot"></div>
+                                </div>
+                                <div class="skill-title">Frontend Development</div>
+                                <div class="skill-subtitle">Technical Implementation</div>
+                            </div>
+                            
+                            <div class="skill-card skill-card-3">
+                                <div class="skill-icon skill-icon-business">
+                                    <div class="icon-element chart-bg"></div>
+                                    <div class="icon-element chart-main"></div>
+                                    <div class="icon-element chart-bar-1"></div>
+                                    <div class="icon-element chart-bar-2"></div>
+                                </div>
+                                <div class="skill-title">Business Analysis</div>
+                                <div class="skill-subtitle">Strategic Thinking</div>
+                            </div>
+                            
+                            <div class="skill-card skill-card-4">
+                                <div class="skill-icon skill-icon-problem">
+                                    <div class="icon-element puzzle-outer"></div>
+                                    <div class="icon-element puzzle-inner"></div>
+                                    <div class="icon-element puzzle-center"></div>
+                                </div>
+                                <div class="skill-title">Problem Solving</div>
+                                <div class="skill-subtitle">Creative Solutions</div>
+                            </div>
+                        </div>
+                        
+                        <!-- Education highlight -->
+                        <div class="education-card">
+                            <div class="education-icon">
+                                <div class="icon-element edu-book"></div>
+                                <div class="icon-element edu-line-1"></div>
+                                <div class="icon-element edu-line-2"></div>
+                            </div>
+                            <div class="education-content">
+                                <h4 class="education-title">Education</h4>
+                                <p class="education-text">
+                                    Bachelor's in Business Information Systems from University of Computer Studies, Mandalay
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-image">
+                        <div class="image-container">
+                            <div class="image-bg"></div>
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=500&h=500&fit=crop&crop=face" 
+                                 alt="Arkar Nay Naing - UI/UX Designer" class="profile-image">
+                            <div class="image-overlay"></div>
+                            <div class="image-accent"></div>
+                        </div>
+                        
+                        <div class="info-card">
+                            <h3 class="info-title">What I Do</h3>
+                            <div class="info-list">
+                                <div class="info-item">
+                                    <div class="info-dot"></div>
+                                    <div class="info-content">
+                                        <div class="info-item-title">User Experience Design</div>
+                                        <div class="info-item-desc">Research, wireframing, prototyping, and testing</div>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-dot"></div>
+                                    <div class="info-content">
+                                        <div class="info-item-title">User Interface Design</div>
+                                        <div class="info-item-desc">Visual design, design systems, and brand alignment</div>
+                                    </div>
+                                </div>
+                                <div class="info-item">
+                                    <div class="info-dot"></div>
+                                    <div class="info-content">
+                                        <div class="info-item-title">Product Strategy</div>
+                                        <div class="info-item-desc">User research, competitive analysis, and roadmapping</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="work" class="portfolio-section">
+            <div class="section-background">
+                <!-- Portfolio-specific animations -->
+                <div class="portfolio-particles">
+                    <div class="portfolio-particle" style="left: 10%; top: 15%;"></div>
+                    <div class="portfolio-particle" style="left: 20%; top: 25%;"></div>
+                    <div class="portfolio-particle" style="left: 30%; top: 35%;"></div>
+                    <div class="portfolio-particle" style="left: 40%; top: 45%;"></div>
+                    <div class="portfolio-particle" style="left: 50%; top: 55%;"></div>
+                    <div class="portfolio-particle" style="left: 60%; top: 65%;"></div>
+                    <div class="portfolio-particle" style="left: 70%; top: 75%;"></div>
+                    <div class="portfolio-particle" style="left: 80%; top: 85%;"></div>
+                    <div class="portfolio-particle" style="left: 90%; top: 20%;"></div>
+                    <div class="portfolio-particle" style="left: 15%; top: 60%;"></div>
+                    <div class="portfolio-particle" style="left: 25%; top: 70%;"></div>
+                    <div class="portfolio-particle" style="left: 35%; top: 80%;"></div>
+                    <div class="portfolio-particle" style="left: 45%; top: 15%;"></div>
+                    <div class="portfolio-particle" style="left: 55%; top: 25%;"></div>
+                    <div class="portfolio-particle" style="left: 65%; top: 35%;"></div>
+                </div>
+                
+                <!-- Enhanced cyberpunk effects -->
+                <div class="portfolio-wave portfolio-wave-1"></div>
+                <div class="portfolio-wave portfolio-wave-2"></div>
+                <div class="portfolio-stream portfolio-stream-1"></div>
+                <div class="portfolio-stream portfolio-stream-2"></div>
+                <div class="portfolio-geo portfolio-geo-1"></div>
+                <div class="portfolio-geo portfolio-geo-2"></div>
+                <div class="portfolio-grid"></div>
+                <div class="portfolio-circuit portfolio-circuit-1"></div>
+                <div class="portfolio-circuit portfolio-circuit-2"></div>
+                <div class="portfolio-orb portfolio-orb-1"></div>
+                <div class="portfolio-orb portfolio-orb-2"></div>
+                <div class="portfolio-scan"></div>
+            </div>
+            
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title neon-text">Featured Work</h2>
+                    <p class="section-subtitle">
+                        Real projects showcasing my journey from concept to completion, focusing on user-centered design and technical excellence
+                    </p>
+                </div>
+                
+                <div class="portfolio-grid">
+                    <!-- Project 1: CinemaBook -->
+                    <div class="project-card">
+                        <div class="project-badge">Web Application</div>
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1587135325273-adef4e88bc25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" 
+                                 alt="CinemaBook - Movie Ticket System">
+                            <div class="project-overlay"></div>
+                            <div class="project-meta">
+                                <div class="meta-item">Duration: 3 months</div>
+                                <div class="meta-client">Personal Project</div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">CinemaBook - Movie Ticket System</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p class="project-description">
+                                A comprehensive movie ticket booking platform featuring real-time seat selection, multiple payment options, and intuitive user flow. Designed to streamline the cinema experience from movie discovery to ticket confirmation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">React</span>
+                                <span class="tag">Node.js</span>
+                                <span class="tag">Real-time</span>
+                                <span class="tag">Payment Gateway</span>
+                                <span class="tag">Mobile-First</span>
+                            </div>
+                            <button class="project-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: LH Bank AI -->
+                    <div class="project-card">
+                        <div class="project-badge">UI/UX Design</div>
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1575388902449-6bca946ad549?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" 
+                                 alt="LH Bank AI Assistant">
+                            <div class="project-overlay"></div>
+                            <div class="project-meta">
+                                <div class="meta-item">Duration: 2 months</div>
+                                <div class="meta-client">LH Bank</div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">LH Bank AI Assistant</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p class="project-description">
+                                Interactive AI chatbot animations and interface design for LH Bank's customer service platform. Features include natural conversation flows, smooth micro-interactions, and contextual help animations to enhance user engagement.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">UI Animation</span>
+                                <span class="tag">Micro-interactions</span>
+                                <span class="tag">Banking UX</span>
+                                <span class="tag">AI Interface</span>
+                                <span class="tag">Figma</span>
+                            </div>
+                            <button class="project-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3: Millian Cake -->
+                    <div class="project-card">
+                        <div class="project-badge">Full-Stack Development</div>
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1607877107150-de8a24f3900b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" 
+                                 alt="Millian Cake E-commerce">
+                            <div class="project-overlay"></div>
+                            <div class="project-meta">
+                                <div class="meta-item">Duration: 4 months</div>
+                                <div class="meta-client">Millian Cake Company</div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Millian Cake E-commerce</h3>
+                                <span class="project-year">2024</span>
+                            </div>
+                            <p class="project-description">
+                                Custom e-commerce platform for Millian Cake Company featuring elegant product showcases, seamless ordering system, and mobile-optimized checkout. Focused on creating a delightful shopping experience for premium baked goods.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">E-commerce</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Responsive Design</span>
+                                <span class="tag">Cart System</span>
+                                <span class="tag">Food Tech</span>
+                            </div>
+                            <button class="project-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4: Veracity -->
+                    <div class="project-card">
+                        <div class="project-badge">Design</div>
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=1080" 
+                                 alt="Veracity - Digital Signature App">
+                            <div class="project-overlay"></div>
+                            <div class="project-meta">
+                                <div class="meta-item">Duration: 6 months</div>
+                                <div class="meta-client">Enterprise Client</div>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3 class="project-title">Veracity - Digital Signature App</h3>
+                                <span class="project-year">2023</span>
+                            </div>
+                            <p class="project-description">
+                                Secure digital signature application with document management, multi-party signing workflows, and compliance features. Built with a focus on security, user experience, and legal document integrity.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Digital Security</span>
+                                <span class="tag">Document Management</span>
+                                <span class="tag">Authentication</span>
+                                <span class="tag">PDF Processing</span>
+                                <span class="tag">Legal Tech</span>
+                            </div>
+                            <button class="project-btn">View Case Study</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="portfolio-cta">
+                    <button class="btn btn-large">View All Projects</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title neon-text">Skills & Expertise</h2>
+                    <p class="section-subtitle">
+                        Technologies and tools I use to bring ideas to life
+                    </p>
+                </div>
+                
+                <div class="skills-content">
+                    <!-- Skills content would go here -->
+                    <div class="skills-placeholder">
+                        <p>Technical skills and tools showcase coming soon...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title neon-text">Get In Touch</h2>
+                    <p class="section-subtitle">
+                        Let's discuss your next project or just say hello
+                    </p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>arkarnaynaing1058@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+95 9796599476</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-text">
+                        <p>&copy; 2024 Arkar Nay Naing. All rights reserved.</p>
+                    </div>
+                    <div class="footer-social">
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">Dribbble</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
